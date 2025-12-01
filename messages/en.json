@@ -1,0 +1,482 @@
+{
+  "HomePage": {
+    "title": "Architect of a New Era in Healthcare",
+    "description": "VERA Premium Care is an R&D and innovation initiative founded by experts, academics, and physicians with decades of experience in hospital management, health informatics, health bureaucracy, and software. Our goal is to create innovative solutions in health technology and develop sustainable systems that add real value to the sector.",
+    "buttons": {
+      "primary": "Book Appointment",
+      "secondary": "Explore VERA Ecosystem"
+    }
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About Us",
+    "universe": "VERA Universe",
+    "solutions": "Solutions",
+    "contact": "Contact",
+    "appointment": "Book Appointment",
+    "dropdown": {
+      "why": "Why VERA?",
+      "how": "How It Works",
+      "platform": "Digital Platform",
+      "sectors": "Industries Served",
+      "outcomes": "Outcomes & Success",
+      "international": "International Patients",
+      "corporate": "Corporate Solutions"
+    }
+  },
+  "Footer": {
+    "brandDesc": "A global health ecosystem combining science, technology, genetics, and digital health platforms. Presenting the future of modern medicine today.",
+    "titles": {
+      "pages": "Main Pages",
+      "solutions": "Solutions",
+      "contact": "Contact Info"
+    },
+    "pages": {
+      "home": "Home",
+      "about": "About Us",
+      "universe": "VERA Universe",
+      "contact": "Contact",
+      "international": "International Patients"
+    },
+    "solutions": {
+      "why": "Why VERA?",
+      "how": "How It Works",
+      "platform": "Digital Platform",
+      "sectors": "Industries Served",
+      "outcomes": "Outcomes",
+      "corporate": "Corporate Solutions"
+    },
+    "contact": {
+      "address": "HQ: Istanbul / Turkiye",
+      "phone": "+90 (5XX) XXX XX XX",
+      "email": "info@verapremiumcare.com",
+      "hours": "24/7 Support"
+    },
+    "legal": {
+      "copyright": "© 2025 VERA Premium Care. All rights reserved.",
+      "kvkk": "GDPR / KVKK",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "cookies": "Cookie Policy"
+    }
+  },
+  "TrustSection": {
+    "tagline": "Global Standards of Trust, Clinical Compliance, and Scientific Transparency",
+    "description": "VERA Premium Care conducts all health services in full compliance with international quality standards, Ministry of Health regulations, and digital health protocols. Data security, clinical ethics, patient privacy, and transparent reporting are the cornerstones of our ecosystem.",
+    "subDescription": "Thanks to our E-Nabız, Medula, e-Prescription, and e-Report integrations, all processes are legal, traceable, and auditable.",
+    "features": {
+      "f1": "Ministry of Health Licensed & Compliant",
+      "f2": "International Digital Health Standards",
+      "f3": "E-Nabız, Medula, e-Prescription Integration",
+      "f4": "Academic & Clinical Collaborations",
+      "f5": "Biotech & Genetic Infrastructure Assurance",
+      "f6": "KVKK & GDPR Compliant Data Security",
+      "f7": "Verifiable Clinical Outcomes"
+    },
+    "labels": {
+      "trustedBy": "Strategic Partners"
+    }
+  },
+  "AboutSection": {
+    "tagline": "A Global Innovation Bringing the Future Health Ecosystem to Life Today",
+    "intro": {
+      "p1": "VERA Premium Care is a global structure that creates a fully integrated health ecosystem by combining health, biotechnology, digital health platforms, and clinical expertise.",
+      "p2": "Unlike classic health services, VERA's model is not just a clinic, software, or lab. It is a new generation health architecture that gathers them all under one central ecosystem."
+    },
+    "pillars": {
+      "title": "The VERA Philosophy",
+      "p1_title": "Scientific Accuracy",
+      "p1_desc": "Every step is supported by clinical guidelines, genetic studies, and biomedical data science.",
+      "p2_title": "Digital Integration",
+      "p2_desc": "Doctors, nurses, labs, patients, and institutions meet on a single platform.",
+      "p3_title": "Personalization",
+      "p3_desc": "Every individual is evaluated based on their own biomarkers and genetic structure.",
+      "p4_title": "Sustainable Tracking",
+      "p4_desc": "VERA integrates the patient into a long-term health journey."
+    },
+    "ecosystem": {
+      "title": "360° Service Under One Roof",
+      "items": [
+        "VERA Doctors - Remote Health",
+        "VERA Nurses - Home Care",
+        "VERA Phlebotomy - Sample Mgmt",
+        "VERA | Intergen - Genetics",
+        "VERA Cellular - Regenerative",
+        "VERA Air Clinic - Ambulance",
+        "VERA Wellbeing - Longevity",
+        "VERA Masterclass - Education"
+      ]
+    },
+    "missionVision": {
+      "mission": "To transform healthcare into a science-led, technology-empowered, and human-centric ecosystem.",
+      "vision": "To be the global leader in personalized health, longevity, and digital medicine."
+    }
+  },
+  "UniverseSection": {
+    "tagline": "Digital Health + Clinical Science + Genetics + Regenerative Medicine = One Ecosystem",
+    "description": "The VERA Universe is a fully integrated global health system gathering all components of modern healthcare under one roof. Doctors, nurses, labs, genetics, biotech, ambulance, wellbeing, and education processes are seamlessly connected.",
+    "cards": {
+      "doctors": { "title": "VERA Doctors", "desc": "Remote Health Platform. 24/7 access to specialists, e-Prescriptions, and digital treatment plans." },
+      "nurses": { "title": "VERA Nurses", "desc": "Home Health & On-Site Care. Professional nursing network for home care and examinations." },
+      "blood": { "title": "VERA Phlebotomy", "desc": "Digital Sample Management. Safe sample collection at home/work with digital lab integration." },
+      "intergen": { "title": "Intergen Genetics", "desc": "Genetic Diagnosis Center. 200+ test portfolio, oncogenetic analysis, and clinical reporting." },
+      "avicerna": { "title": "AviceRNA Bio", "desc": "Biotech & Stem Cell. Advanced therapeutic and cellular products produced in GMP facilities." },
+      "cellular": { "title": "VERA Cellular", "desc": "Regenerative Medicine. Cellular therapies to reduce inflammation and promote regeneration." },
+      "air": { "title": "VERA Air Clinic", "desc": "Air & Ground Ambulance. 24/7 operations for emergency response and international transfer." },
+      "wellbeing": { "title": "VERA Wellbeing", "desc": "Longevity & Performance. Biomarker-based life management and longevity protocols." },
+      "masterclass": { "title": "VERA Masterclass", "desc": "Education Platform. Specialized training in digital health and genetics for professionals." },
+      "medical": { "title": "VERA Medical Services", "desc": "International Operations. Global patient management, clinical planning, and coordination center." }
+    }
+  },
+  "WhyVeraSection": {
+    "tagline": "Scientific and Technological Superiority That Makes VERA Unique",
+    "subTagline": "A global health model combining modern medicine, digital technology, and advanced biotechnology under one roof.",
+    "description": "VERA Premium Care offers a completely different approach from classic healthcare. It designs the patient's journey not just as a treatment process, but as a biologically measurable, trackable, and optimized life model.",
+    "cards": {
+      "leadership": { "title": "Scientific Leadership & Governance", "desc": "All processes are managed by a scientific board. Decisions are made based on evidence-based medicine and international guidelines." },
+      "security": { "title": "Regulation & Data Security", "desc": "Full legal compliance with Ministry of Health integrations (E-Nabız, Medula) and GDPR/KVKK data protection standards." },
+      "digital": { "title": "Digital Technology Integration", "desc": "Doctor, nurse, and lab processes merge on a single digital platform. Operational speed increases, margin of error drops to zero." },
+      "genetics": { "title": "Genetics & Biomarker Focused", "desc": "Personalized medicine strategies created through genetic tests and metabolic analyses specific to the individual." },
+      "biotech": { "title": "Advanced Biotech Capacity", "desc": "World-class regenerative medicine infrastructure in stem cell, exosome, and genetic diagnosis powered by AviceRNA and Intergen." },
+      "longevity": { "title": "Longevity & Modern Philosophy", "desc": "Targeting not just disease treatment, but longevity, performance enhancement, and biological age optimization." }
+    },
+    "closing": "VERA Premium Care redefines health with scientific accuracy, technological integration, and genetic data power, carrying individuals to the medicine of the future today."
+  },
+  "JourneySection": {
+    "tagline": "A Scientific, Digital, and Personalized Health Journey",
+    "subTagline": "A 6-step premium care model that analyzes, manages, and optimizes your health step by step.",
+    "intro": "VERA Care Journey is the most advanced form of modern health approach. Doctors, nurses, labs, and digital platforms unite in a single journey to offer a fully integrated experience.",
+    "steps": {
+      "s1": { "title": "Biological Profile & Pre-Assessment", "desc": "Analysis of medical history, lifestyle, and genetic predisposition. Examination of key biomarkers and risk factors by the expert team." },
+      "s2": { "title": "Expert Doctor Evaluation", "desc": "Interpretation of findings and creation of a personalized health plan. Strategy determination based on genetic and biomarker data." },
+      "s3": { "title": "On-Site Service with VERA Nurses", "desc": "Executing the doctor's plan in the field. Sample collection, treatment applications, and tests performed at home or workplace." },
+      "s4": { "title": "Laboratory & Genetic Analysis", "desc": "In-depth analysis of samples at Intergen and partner labs. Oncogenetic, metabolic, and longevity testing." },
+      "s5": { "title": "Personalized Treatment Program", "desc": "Vitamin-mineral adjustments, longevity protocols, and regenerative treatment planning. A scientific roadmap unique to each individual." },
+      "s6": { "title": "Continuous Monitoring & Digital Dashboard", "desc": "Where the process begins, not ends. Real-time data tracking, trend analysis, and doctor supervision via the digital dashboard." }
+    },
+    "closing": {
+      "title": "The VERA Philosophy",
+      "text": "VERA is not just about 'treating disease', but a new generation health model that 'manages health and extends life'."
+    }
+  },
+  "OutcomesSection": {
+    "tagline": "Scientific Measurement, Evidence-Based Results, and Clinical Efficacy",
+    "subTagline": "The VERA Ecosystem doesn't just deliver services; it measures, analyzes, and continuously improves them.",
+    "intro": "VERA Premium Care is a data-driven health model that regularly measures the clinical impact of every service provided. All processes are evaluated with real-time data, KPIs, and clinical outcome reports.",
+    "cards": {
+      "c1": { "val": "92%", "title": "Patient Satisfaction", "desc": "Service quality and patient experience score above international premium standards." },
+      "c2": { "val": "72k+", "title": "Remote Examinations", "desc": "Digital consultations performed with rapid access, accurate clinical decisions, and low error rates." },
+      "c3": { "val": "18k+", "title": "Home Health Visits", "desc": "High professionalism and digital reporting in home care, dressing, and examination processes." },
+      "c4": { "val": "55+", "title": "Corporate Partners", "desc": "Sustainable strong network with hospitals, insurance companies, and global organizations." },
+      "c5": { "val": "200+", "title": "Genetic Test Types", "desc": "Broad test portfolio performed and clinically interpreted in collaboration with Intergen." },
+      "c6": { "val": "40%", "title": "Biomarker Improvement", "desc": "Average improvement rate in inflammation and metabolic indicators in Longevity programs." },
+      "c7": { "val": "24/7", "title": "Digital Monitoring", "desc": "Uninterrupted data flow and operational transparency between doctor, nurse, and patient." },
+      "c8": { "val": "1.5k+", "title": "Emergency Response", "desc": "Life-saving speed in ground and air ambulance operations with VERA Air Clinic." }
+    },
+    "dashboard": {
+      "title": "VERA Outcomes Dashboard",
+      "desc": "Data, algorithms, and clinical feedback combine to form VERA's quality management system.",
+      "m1": { "title": "Clinical Efficacy", "sub": "Treatment Response Rate" },
+      "m2": { "title": "Operational Quality", "sub": "Service Speed" },
+      "m3": { "title": "Patient Experience", "sub": "Net Promoter Score" }
+    },
+    "closing": "VERA's success results are the natural outcomes of a powerful ecosystem where modern medicine, biotechnology, and digital health converge."
+  },
+  "DigitalSection": {
+    "tagline": "An Integrated Platform Making Healthcare Digital, Smart, and Transparent",
+    "subTagline": "Doctor, nurse, lab, genetic testing, field operations, and clinical reporting on a single platform.",
+    "intro": "VERA Digital Platform is a modern health operating system uniting patients, doctors, nurses, and labs. All processes—from appointment to genetic results—are trackable on a single screen.",
+    "platforms": {
+      "doctors": { "title": "VERA Doctors", "desc": "Premium physician interface for remote exams, e-Prescriptions, and clinical reporting." },
+      "nurses": { "title": "VERA Nurses", "desc": "Mobile nurse assistant managing field operations, home care, and sample processes." },
+      "intergen": { "title": "Intergen Genetics", "desc": "Analysis platform interpreting and reporting genetic test results clinically." },
+      "medical": { "title": "VERA Medical Services", "desc": "Global patient management, treatment planning, and international operations panel." },
+      "blood": { "title": "VERA Phlebotomy", "desc": "Digital system managing sample tracking, barcoding, and lab integration." }
+    },
+    "features": [
+      "Secure Login & 2FA", "GDPR Compliant", "Real-Time Comm.", "Full Digital Logs", 
+      "Cloud Infrastructure", "Mobile & Desktop", "E-Health Integration", "Analytics Dashboards"
+    ],
+    "flow": {
+      "title": "Integrated Workflow",
+      "steps": ["Doctor", "Nurse", "Laboratory", "Genetics", "Treatment", "Dashboard", "Follow-up"]
+    }
+  },
+  "JoinSection": {
+    "tagline": "Let's Manage Your Health Together",
+    "subTagline": "Join the scientific, personalized, and digital health model.",
+    "description": "VERA Premium Care combines modern medicine with technology, genetics, and advanced biotechnology to offer an accessible health ecosystem. We are here to protect and prepare your health for the future.",
+    "cards": {
+      "individual": {
+        "title": "Individual Health Service",
+        "desc": "Consult our doctors immediately. Fast appointments for remote health, home care, or genetic tests.",
+        "btn": "Book Appointment"
+      },
+      "corporate": {
+        "title": "Corporate Partnerships",
+        "desc": "360° health solutions for your organization. Comprehensive management for companies and hospitals.",
+        "btn": "Get Corporate Offer"
+      },
+      "professional": {
+        "title": "Health Professionals",
+        "desc": "Career opportunities for doctors, nurses, and experts. Be a part of the VERA ecosystem.",
+        "btn": "Professional Application"
+      }
+    },
+    "whatsapp": "24/7 WhatsApp Support: Write to us, we reply in seconds."
+  },
+  "WhyVeraPage": {
+    "hero": {
+      "label": "Future Health Vision",
+      "title": "A Scientific and Digital Ecosystem Redefining Health",
+      "subtitle": "VERA Premium Care combines modern medicine, genetics, digital health technologies, and field operations to offer an accessible, personalized, and sustainable health model for everyone.",
+      "desc": "Health is no longer just treatment. Health is a life journey that is tracked, managed, and optimized. VERA supports this journey with scientific accuracy and advanced technology."
+    }
+  },
+  "AboutPage": {
+    "hero": {
+      "label": "About Us",
+      "title_line1": "A New Era in",
+      "title_line2": "Trusted Healthcare",
+      "desc": "As VERA Premium Care, we create a reliable, accessible, and modern health ecosystem by bringing together home health services, nursing, and digital health technologies.",
+      "stats": {
+        "s1_val": "150K+", "s1_label": "Patients",
+        "s2_val": "870+", "s2_label": "Medical Staff",
+        "s3_val": "99%", "s3_label": "Satisfaction"
+      },
+      "features": {
+        "f1_title": "24/7 Medical Support", "f1_desc": "We are with you whenever you need us",
+        "f2_title": "Certified Professionals", "f2_desc": "Service from licensed doctors and nurses",
+        "f3_title": "Personalized Care", "f3_desc": "Care plans tailored to each patient",
+        "f4_title": "Digital Health System", "f4_desc": "Modern technology and health combined"
+      }
+    },
+    "story": {
+      "label": "Our Story",
+      "title": "The Story of VERA",
+      "p1": "VERA Premium Care is an innovative health model built upon Turkey's strong healthcare infrastructure and years of clinical experience.",
+      "p2": "Its founding purpose was to transcend the limits of the classic health system by combining modern medical components into a single ecosystem:",
+      "components": {
+        "c1": "Scientific Data",
+        "c2": "Genetic Analysis",
+        "c3": "Digital Tracking",
+        "c4": "Field Operations",
+        "c5": "Regenerative Medicine",
+        "c6": "Longevity Approach"
+      },
+      "closing": "VERA aims to transform individuals' relationship with health from a “reactive model” to a proactive, measurable, and continuously monitored model."
+    }
+  },
+  "CorporatePage": {
+    "hero": {
+      "label": "Corporate Solutions",
+      "title": "Health in Your Workplace, Efficiency in Your Business",
+      "subtitle": "End-to-end health management and employee wellbeing programs for companies, hotels, factories, and airlines.",
+      "btn": "Get Corporate Offer"
+    },
+    "sectors": {
+      "title": "Industries We Serve",
+      "subtitle": "We offer our integrated health solutions together with different institutions and business partners.",
+      "list": {
+        "hospitals": "Hospitals",
+        "clinics": "Clinics",
+        "labs": "Laboratories",
+        "pharmacies": "Pharmacies",
+        "tourism": "Medical Tourism",
+        "airlines": "Airlines",
+        "companies": "Companies",
+        "public": "Public Sector",
+        "ngos": "NGOs"
+      }
+    },
+    "values": {
+      "title": "Our Values",
+      "subtitle": "As VERA Premium Care, we build all our services on international standards, strong ethical principles, and reliable technological infrastructure. Our main priority is to offer reliable, transparent, and sustainable solutions to our patients, business partners, and health professionals at every stage.",
+      "cards": {
+        "v1_title": "Assurance of Service Quality",
+        "v1_desc": "We apply the most accurate care approaches for every patient by offering world-class, personalized, and effective health services.",
+        "v2_title": "Financial Security",
+        "v2_desc": "We offer a secure payment infrastructure and clear cost information by ensuring full transparency in all financial processes.",
+        "v3_title": "Service Efficiency",
+        "v3_desc": "We provide an accurate, fast, and uninterrupted service flow suitable for the needs of patients and health institutions.",
+        "v4_title": "Compliance with Ethical Values",
+        "v4_desc": "We adopt carrying out all health processes in full compliance with medical ethical principles as a fundamental responsibility.",
+        "v5_title": "Data Privacy",
+        "v5_desc": "We meticulously ensure the protection of patient and institution information within the framework of international security standards.",
+        "v6_title": "Communication Assurance",
+        "v6_desc": "We offer an uninterrupted and secure communication infrastructure between health institutions, patients, and health professionals."
+      }
+    },
+    "cta": {
+      "title": "Custom Health Plan for Your Organization",
+      "desc": "Let's define your needs and build a health ecosystem specific to you.",
+      "btn": "Contact Us"
+    }
+  },
+  "ProcessPage": {
+    "hero": {
+      "label": "Process Management",
+      "title": "A Seamless Journey Designed for You",
+      "desc": "VERA Premium Care simplifies complex health processes for you. We are with you at every step, from the first contact to post-treatment."
+    },
+    "timeline": {
+      "step1_title": "Application & Digital File",
+      "step1_desc": "Create your registration via our website or mobile app. Securely upload your medical history, reports, and genetic data to the cloud.",
+      "step2_title": "360° Expert Assessment",
+      "step2_desc": "Your file is reviewed by our council consisting of internal medicine, genetics, and cardiology experts. A preliminary protocol specific to you is prepared.",
+      "step3_title": "Concierge & Planning",
+      "step3_desc": "For our international patients, flight, visa, accommodation, and transfer processes are organized by your personal assistant.",
+      "step4_title": "VIP Welcome & Treatment",
+      "step4_desc": "You are welcomed at the airport. Your treatment begins in our clinic or contracted hospitals without any waiting time.",
+      "step5_title": "Genetic & Biological Analysis",
+      "step5_desc": "Detailed genetic screenings are performed at Intergen laboratories. Your treatment is optimized not just for today, but to cover your future as well.",
+      "step6_title": "Continuous Monitoring & Longevity",
+      "step6_desc": "Our relationship doesn't end when the treatment does. Your health data is monitored 24/7 via the VERA Dashboard, and you receive proactive alerts."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "subtitle": "Answering the questions on your mind.",
+      "q1": "Do you provide visa support for foreign patients?",
+      "a1": "Yes, our VERA Medical Services department sends you an official invitation letter and supports you with consular procedures during your visa process.",
+      "q2": "Does my insurance cover the treatment?",
+      "a2": "We have agreements with many global insurance companies. When you forward your policy to us, our provision team will make an inquiry for you.",
+      "q3": "How long does it take to get my results?",
+      "a3": "Routine tests are concluded within 24 hours, while comprehensive genetic panels take 3-4 weeks and are uploaded to your digital panel.",
+      "q4": "Can I speak to my doctor in my own language?",
+      "a4": "Yes, interpreters and assistants speaking English, Arabic, Russian, and French are with you 24/7 within VERA."
+    }
+  },
+  "PlatformPage": {
+    "hero": {
+      "label": "Health OS v2.0",
+      "title": "The Digital Backbone of Healthcare",
+      "desc": "VERA is not just a service provider, but an end-to-end integrated tech company. We process, analyze, and make sense of health data securely with our proprietary software."
+    }
+  },
+  "SectorsPage": {
+    "hero": {
+      "label": "Sectoral Solutions",
+      "title": "Integrated Health Infrastructure for Diverse Industries",
+      "desc": "VERA Premium Care offers customized health and technology solutions for a wide range of sectors, from hospitals to airlines, public institutions to global companies."
+    },
+    "list": {
+      "hospitals": { "title": "Hospitals", "desc": "We digitize patient follow-up processes and reduce hospital load with home care and post-discharge tracking services." },
+      "clinics": { "title": "Clinics", "desc": "We increase service capacity by providing laboratory and genetic test infrastructure for boutique clinics." },
+      "labs": { "title": "Laboratories", "desc": "We carry laboratory operations to the field with sample logistics and digital reporting integration." },
+      "pharmacies": { "title": "Pharmacies", "desc": "Digital integration solutions in medication tracking and consultancy processes." },
+      "tourism": { "title": "Medical Tourism", "desc": "End-to-end management of visa, transfer, accommodation, and treatment processes for international patients." },
+      "airlines": { "title": "Airlines", "desc": "Health screenings for flight crews, 'Fit to Fly' reports, and air ambulance operations." },
+      "companies": { "title": "Corporate Companies", "desc": "We increase efficiency with employee health, wellbeing programs, and on-site infirmary services." },
+      "public": { "title": "Public Institutions", "desc": "Strategic partnership in public health projects and digital health transformation." },
+      "ngos": { "title": "NGOs", "desc": "Operational and medical support in humanitarian aid and health projects." }
+
+    },
+    "collaboration": {
+      "title": "Collaboration Model",
+      "desc": "We offer a flexible, scalable, and digital-based partnership structure tailored to your institution's needs.",
+      "btn": "Become a Partner"
+    }
+  },
+  "OutcomesPage": {
+    "hero": {
+      "label": "Clinical Success & Data",
+      "title": "Evidence-Based, Measurable, and Transparent Results",
+      "desc": "Every step is recorded in the VERA Premium Care ecosystem. Our treatment success rates, patient satisfaction, and operational speed perform above international standards."
+    },
+    "impact": {
+      "title": "Clinical Impact Report",
+      "desc": "Our current success rates in chronic disease management and preventive medicine.",
+      "diabetes": "Diabetes Management",
+      "diabetes_desc": "Average reduction in HbA1c levels",
+      "hypertension": "Hypertension",
+      "hypertension_desc": "Rate of patients with controlled blood pressure",
+      "weight": "Metabolic Health",
+      "weight_desc": "Body Mass Index (BMI) optimization",
+      "genetics": "Genetic Risk Management",
+      "genetics_desc": "Success in preventive treatment via early detection of hereditary risks"
+    },
+    "metrics": {
+      "title": "Operational Excellence",
+      "m1_val": "99.8%", "m1_label": "Diagnostic Accuracy",
+      "m2_val": "12min", "m2_label": "Avg. Response Time",
+      "m3_val": "96%", "m3_label": "Treatment Adherence",
+      "m4_val": "4.9/5", "m4_label": "Patient Satisfaction"
+    }
+  },
+  "InternationalPage": {
+    "hero": {
+      "label": "Health Tourism & Global Care",
+      "title": "World-Class Healthcare Beyond Borders",
+      "desc": "Wherever you are in the world, VERA Premium Care is just a flight away. We manage your entire process from VIP transfer to accommodation, treatment to return home."
+    },
+    "steps": {
+      "title": "Your Step-by-Step Health Journey",
+      "s1_title": "Free Second Opinion", "s1_desc": "Send your reports, and our experts will create your treatment plan and cost table within 24 hours.",
+      "s2_title": "Travel Planning", "s2_desc": "Visa support, flight organization, and hotel reservations are handled by our team.",
+      "s3_title": "VIP Welcome", "s3_desc": "We welcome you at the airport with our private vehicle and ensure your transfer to your hotel and clinic.",
+      "s4_title": "Treatment & Care", "s4_desc": "Receive your treatment without waiting time, accompanied by an assistant who speaks your language."
+    },
+    "services": {
+      "title": "Exclusive Concierge Services",
+      "hotel_title": "5-Star Accommodation", "hotel_desc": "Comfortable stay opportunities at contracted luxury hotels.",
+      "transfer_title": "VIP Transfer", "transfer_desc": "Private chauffeur service between airport and clinic.",
+      "lang_title": "Interpreter Support", "lang_desc": "Assistants speaking English, Arabic, Russian, and French.",
+      "legal_title": "Legal Support", "legal_desc": "Full support in visa, insurance, and official document procedures."
+    },
+    "cta": {
+      "title": "Start Planning Your Treatment",
+      "btn": "International Patient Form"
+    }
+  },
+  "UniversePage": {
+    "hero": {
+      "label": "VERA Universe",
+      "title": "360° Integrated Health Ecosystem",
+      "desc": "All components of health under one roof, from doctors to nurses, genetics to biotechnology, ambulances to education."
+    },
+    "cards": {
+      "doctors": { "title": "VERA Doctors", "desc": "24/7 Remote Video Consultation and Digital Health." },
+      "nurses": { "title": "VERA Nurses", "desc": "Professional Home Care and Field Nursing." },
+      "blood": { "title": "VERA Phlebotomy", "desc": "On-site Sample Collection and Logistics Management." },
+      "intergen": { "title": "VERA Intergen", "desc": "Advanced Genetic Diagnosis and Molecular Analysis Center." },
+      "avicerna": { "title": "AviceRNA Bio", "desc": "RNA-Based Biotechnology and Stem Cell Production." },
+      "cellular": { "title": "Cellular Treatments", "desc": "Regenerative Medicine and Cellular Treatment Protocols." },
+      "air": { "title": "VERA Air Clinic", "desc": "International Transfer with Air and Ground Ambulance." },
+      "wellbeing": { "title": "VERA Wellbeing", "desc": "Longevity, Detox, and Lifestyle Management." },
+      "masterclass": { "title": "VERA Masterclass", "desc": "Academy and Training for Health Professionals." },
+      "medical": { "title": "Medical Services", "desc": "Global Patient Operations and Health Tourism." },
+      "labs": { "title": "VERA Labs", "desc": "Integrated Laboratory and Result Reporting Network." },
+      "obesity": { "title": "VERA Obesity", "desc": "Metabolic Surgery and Obesity Management Center." },
+      "genetics": { "title": "VERA Genetics", "desc": "Personalized Genetic Counseling Services." },
+      "group": { "title": "VERA Health Group", "desc": "Strategic Management and Health Investments Center." }
+    }
+  },
+  "ContactPage": {
+    "hero": {
+      "label": "Contact Us",
+      "title": "We Are With You On Your Health Journey",
+      "desc": "You can contact us 24/7 for your questions, appointment requests, or corporate collaborations."
+    },
+    "form": {
+      "title": "Contact Form",
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Select Subject",
+      "subjects": {
+        "general": "General Inquiry",
+        "appointment": "Appointment Request",
+        "international": "International Patient",
+        "corporate": "Corporate Partnership"
+      },
+      "message": "Your Message",
+      "btn": "Send Message"
+    },
+    "info": {
+      "address": "Headquarters",
+      "address_desc": "Levent, Büyükdere Cd. No:123, Istanbul",
+      "phone": "Call Center",
+      "email": "Email"
+    }
+  }
+}

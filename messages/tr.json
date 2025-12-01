@@ -1,0 +1,483 @@
+{
+  "HomePage": {
+    "title": "Sağlıkta Yeni Bir Çağın Mimarı",
+    "description": "VERA Premium Care, sağlık alanında uzun yıllara dayanan hastanecilik, sağlık bilişimi, sağlık bürokrasisi ve sağlık yazılımları deneyimine sahip uzmanlar, akademisyenler ve hekimlerin bilgi birikimiyle oluşturulan bir AR-GE ve inovasyon girişimidir. Amacımız, sağlık teknolojilerinde yenilikçi çözümler üretmek ve sektöre gerçek değer katan, sürdürülebilir sistemler geliştirmektir.",
+    "buttons": {
+      "primary": "Randevu Al",
+      "secondary": "VERA Ekosistemini Keşfet"
+    }
+  },
+  "Navigation": {
+    "home": "Anasayfa",
+    "about": "Hakkımızda",
+    "universe": "VERA Evreni",
+    "solutions": "Çözümler",
+    "contact": "İletişim",
+    "appointment": "Randevu Al",
+    "dropdown": {
+      "why": "Neden VERA?",
+      "how": "Nasıl Çalışır?",
+      "platform": "Dijital Platform",
+      "sectors": "Hizmet Verdiğimiz Sektörler",
+      "outcomes": "Sonuçlar & Başarı",
+      "international": "Uluslararası Hastalar",
+      "corporate": "Kurumsal Çözümler"
+    }
+  },
+  "Footer": {
+    "brandDesc": "Bilim, teknoloji, genetik ve dijital sağlık platformlarını birleştiren global bir sağlık ekosistemi. Modern tıbbın geleceğini bugünden sunuyoruz.",
+    "titles": {
+      "pages": "Ana Sayfalar",
+      "solutions": "Çözümler",
+      "contact": "İletişim"
+    },
+    "pages": {
+      "home": "Anasayfa",
+      "about": "Hakkımızda",
+      "universe": "VERA Evreni",
+      "contact": "İletişim",
+      "international": "Uluslararası Hastalar"
+    },
+    "solutions": {
+      "why": "Neden VERA?",
+      "how": "Nasıl Çalışır?",
+      "platform": "Dijital Platform",
+      "sectors": "Hizmet Sektörleri",
+      "outcomes": "Sonuçlar",
+      "corporate": "Kurumsal Çözümler"
+    },
+    "contact": {
+      "address": "Merkez Ofis: İstanbul / Türkiye",
+      "phone": "+90 (5XX) XXX XX XX",
+      "email": "info@verapremiumcare.com",
+      "hours": "7/24 Destek"
+    },
+    "legal": {
+      "copyright": "© 2025 VERA Premium Care. Tüm hakları saklıdır.",
+      "kvkk": "KVKK",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanıcı Sözleşmesi",
+      "cookies": "Çerez Politikası"
+    }
+  },
+  "TrustSection": {
+    "tagline": "Global Standartlarda Güven, Klinik Uyum ve Bilimsel Şeffaflık",
+    "description": "VERA Premium Care, sunduğu tüm sağlık hizmetlerini uluslararası kalite standartları, Sağlık Bakanlığı yönetmelikleri ve dijital sağlık regülasyonları ile tam uyumlu şekilde yürütür. Veri güvenliği, klinik etik, hasta mahremiyeti ve şeffaf raporlama; ekosistemimizin temel taşıdır.",
+    "subDescription": "E-Nabız, Medula, e-Reçete ve e-Rapor entegrasyonlarımız sayesinde tüm süreçler yasal, izlenebilir ve denetlenebilir.",
+    "features": {
+      "f1": "Sağlık Bakanlığı Ruhsat ve Yönetmelik Uyumlu",
+      "f2": "Uluslararası Dijital Sağlık Standartları",
+      "f3": "E-Nabız, Medula, e-Reçete Entegrasyonu",
+      "f4": "Akademik & Klinik İş Birlikleri",
+      "f5": "Biyoteknoloji ve Genetik Altyapı Güvencesi",
+      "f6": "KVKK & GDPR Uyumlu Veri Güvenliği",
+      "f7": "Doğrulanabilir Klinik Sonuçlar"
+    },
+    "labels": {
+      "trustedBy": "Stratejik Çözüm Ortakları"
+    }
+  },
+  "AboutSection": {
+    "tagline": "Geleceğin Sağlık Ekosistemini Bugün Hayata Geçiren Global Bir Yenilik",
+    "intro": {
+      "p1": "VERA Premium Care; sağlık, biyoteknoloji, dijital sağlık platformları ve klinik uzmanlığı bir araya getirerek tam entegre bir sağlık ekosistemi oluşturan global bir yapıdır.",
+      "p2": "Klasik sağlık hizmetlerinden farklı olarak, VERA'nın modeli yalnızca bir klinik, yalnızca bir yazılım veya yalnızca bir laboratuvar değildir. Bunların hepsini tek bir merkezi ekosistem altında toplayan yeni nesil bir sağlık mimarisidir."
+    },
+    "pillars": {
+      "title": "VERA Felsefesi",
+      "p1_title": "Bilimsel Doğruluk",
+      "p1_desc": "Her adım; klinik rehberler, genetik çalışmalar ve biyomedikal veri bilimi ile desteklenir.",
+      "p2_title": "Dijital Entegrasyon",
+      "p2_desc": "Doktor, hemşire, laboratuvar, hasta ve kurum tek bir platformda buluşur.",
+      "p3_title": "Kişiselleştirme",
+      "p3_desc": "Her birey, kendi biyobelirteçleri ve genetik yapısı üzerinden değerlendirilir.",
+      "p4_title": "Sürdürülebilir Takip",
+      "p4_desc": "VERA yalnızca bir hizmet vermez; hastayı uzun vadeli bir sağlık yolculuğuna dahil eder."
+    },
+    "ecosystem": {
+      "title": "Tek Çatı Altında 360° Hizmet",
+      "items": [
+        "VERA Doctors - Uzaktan Sağlık",
+        "VERA Nurses - Evde Sağlık",
+        "VERA Kan Alma - Numune Yönetimi",
+        "VERA | Intergen - Genetik",
+        "VERA Cellular - Rejeneratif Tıp",
+        "VERA Air Clinic - Ambulans",
+        "VERA Wellbeing - Longevity",
+        "VERA Masterclass - Eğitim"
+      ]
+    },
+    "missionVision": {
+      "mission": "Sağlık hizmetlerini, bilimin ışığında, teknolojiyle güçlendirilmiş ve insan odaklı bir ekosistem hâline getirmek.",
+      "vision": "Kişiselleştirilmiş sağlık, longevity ve dijital tıpta global lider olmak."
+    }
+  },
+  "UniverseSection": {
+    "tagline": "Dijital Sağlık + Klinik Bilim + Genetik + Rejeneratif Tıp = Tek Bir Ekosistem",
+    "description": "VERA Evreni; modern sağlık hizmetlerinin tüm bileşenlerini tek bir çatı altında toplayan, tam entegre bir global sağlık sistemidir. Doktor, hemşire, laboratuvar, genetik, biyoteknoloji, ambulans, wellbeing ve eğitim süreçleri birbirine kusursuz şekilde bağlıdır.",
+    "cards": {
+      "doctors": { "title": "VERA Doctors", "desc": "Uzaktan Sağlık Platformu. 7/24 uzman hekim erişimi, e-Reçete ve dijital tedavi planları." },
+      "nurses": { "title": "VERA Nurses", "desc": "Evde Sağlık & Yerinde Bakım. Profesyonel hemşire ağımızla evde bakım ve tetkik hizmetleri." },
+      "blood": { "title": "VERA Kan Alma", "desc": "Dijital Numune Yönetimi. Evde veya iş yerinde güvenli numune alımı ve dijital laboratuvar entegrasyonu." },
+      "intergen": { "title": "Intergen Genetics", "desc": "Genetik Tanı Merkezi. 200+ test portföyü, onkogenetik analizler ve klinik raporlama." },
+      "avicerna": { "title": "AviceRNA Bio", "desc": "Biyoteknoloji & Kök Hücre. GMP onaylı tesislerde üretilen ileri tedavi ve hücresel ürünler." },
+      "cellular": { "title": "VERA Cellular", "desc": "Rejeneratif Tıp. İnflamasyonu azaltan ve yenilenmeyi sağlayan hücresel terapiler." },
+      "air": { "title": "VERA Air Clinic", "desc": "Hava & Kara Ambulans. Acil müdahale ve uluslararası hasta transferi için 7/24 operasyon." },
+      "wellbeing": { "title": "VERA Wellbeing", "desc": "Longevity & Performans. Biyobelirteç bazlı yaşam yönetimi ve uzun ömür protokolleri." },
+      "masterclass": { "title": "VERA Masterclass", "desc": "Eğitim Platformu. Sağlık profesyonelleri için dijital sağlık ve genetik uzmanlık eğitimleri." },
+      "medical": { "title": "VERA Medical Services", "desc": "Uluslararası Operasyon. Global hasta yönetimi, klinik planlama ve tedavi koordinasyon merkezi." }
+    }
+  },
+  "WhyVeraSection": {
+    "tagline": "VERA’yı Benzersiz Kılan Bilimsel ve Teknolojik Üstünlük",
+    "subTagline": "Modern tıbbı, dijital teknolojiyi ve ileri biyoteknolojiyi tek bir çatı altında birleştiren global sağlık modeli.",
+    "description": "VERA Premium Care, klasik sağlık hizmetlerinden tamamen farklı bir yaklaşım sunar. Hastanın sağlık yolculuğunu yalnızca bir tedavi süreci olarak değil; biyolojik olarak ölçülebilir, takip edilebilir ve optimize edilebilir bir yaşam modeli olarak tasarlar.",
+    "cards": {
+      "leadership": { "title": "Bilimsel Liderlik & Klinik Yönetişim", "desc": "Tüm süreçler bilim kurulu ve uzman hekimler tarafından yönetilir. Kararlar kanıta dayalı tıp ve uluslararası rehberlere göre alınır." },
+      "security": { "title": "Regülasyon & Veri Güvenliği", "desc": "Sağlık Bakanlığı, E-Nabız, Medula entegrasyonları ve KVKK/GDPR uyumluluğu ile tam yasal ve güvenli süreç yönetimi." },
+      "digital": { "title": "Dijital Teknoloji Entegrasyonu", "desc": "Doktor, hemşire ve laboratuvar süreçleri tek bir dijital platformda birleşir. Operasyonel hız artar, hata payı sıfıra iner." },
+      "genetics": { "title": "Genetik & Biyobelirteç Odaklı", "desc": "Kişiselleştirilmiş tıp modeli ile genetik testler ve metabolik analizler üzerinden bireye özel sağlık stratejileri oluşturulur." },
+      "biotech": { "title": "İleri Biyoteknoloji Kapasitesi", "desc": "AviceRNA ve Intergen gücüyle kök hücre, eksozom ve genetik tanı alanında dünya standartlarında rejeneratif tıp altyapısı." },
+      "longevity": { "title": "Longevity & Modern Felsefe", "desc": "Sadece hastalık tedavisi değil; uzun ömür, performans artışı ve biyolojik yaş optimizasyonu hedeflenir." }
+    },
+    "closing": "VERA Premium Care; bilimsel doğruluk, teknolojik entegrasyon ve genetik veri gücüyle sağlığı yeniden tanımlar ve bireyleri geleceğin tıbbına bugünden taşır."
+  },
+  "JourneySection": {
+    "tagline": "Bilimsel, Dijital ve Kişiselleştirilmiş Bir Sağlık Yolculuğu",
+    "subTagline": "Sağlığınızı adım adım analiz eden, yöneten ve optimize eden 6 aşamalı premium bakım modeli.",
+    "intro": "VERA Care Journey, modern sağlık yaklaşımının en gelişmiş hâlidir. Hekimler, hemşireler, laboratuvarlar ve dijital platform tek bir yolculuk içinde birleşerek hastaya tam entegre bir deneyim sunar.",
+    "steps": {
+      "s1": { "title": "Biyolojik Profil & Ön Değerlendirme", "desc": "Tıbbi geçmiş, yaşam tarzı ve genetik yatkınlık analizi. Temel biyobelirteçler ve risk faktörlerinin uzman ekip tarafından incelenmesi." },
+      "s2": { "title": "Uzman Doktor Değerlendirmesi", "desc": "Bulguların yorumlanması ve kişiselleştirilmiş sağlık planının oluşturulması. Genetik ve biyobelirteç verilerine dayalı strateji belirleme." },
+      "s3": { "title": "VERA Nurses ile Yerinde Hizmet", "desc": "Doktor planının sahaya inmesi. Evde veya iş yerinde numune alımı, tedavi uygulamaları ve tetkiklerin tamamlanması." },
+      "s4": { "title": "Laboratuvar & Genetik Analizler", "desc": "Numunelerin Intergen ve partner laboratuvarlarda derinlemesine incelenmesi. Onkogenetik, metabolik ve longevity testleri." },
+      "s5": { "title": "Kişiselleştirilmiş Tedavi Programı", "desc": "Vitamin-mineral düzenlemeleri, longevity protokolleri ve rejeneratif tedavi planlaması. Her bireye özel bilimsel yol haritası." },
+      "s6": { "title": "Sürekli Takip & Dijital Dashboard", "desc": "Sürecin bitmediği, başladığı nokta. Dijital dashboard üzerinden anlık veri takibi, trend analizleri ve doktor kontrolü." }
+    },
+    "closing": {
+      "title": "VERA'nın Felsefesi",
+      "text": "VERA: 'Hastalığı tedavi eden' değil, 'Sağlığı yöneten ve ömrü uzatan' yeni nesil bir sağlık modelidir."
+    }
+  },
+  "OutcomesSection": {
+    "tagline": "Bilimsel Ölçümleme, Kanıta Dayalı Sonuçlar ve Klinik Etkinlik",
+    "subTagline": "VERA Ekosistemi, hizmetlerini sadece sunmaz; ölçer, analiz eder ve sürekli iyileştirir.",
+    "intro": "VERA Premium Care, sunduğu her hizmetin klinik etkisini düzenli olarak ölçen, veriye dayalı çalışan bir sağlık modelidir. Tüm süreçler gerçek zamanlı veriler, KPI’lar ve klinik sonuç raporları ile değerlendirilir.",
+    "cards": {
+      "c1": { "val": "%92", "title": "Hasta Memnuniyeti", "desc": "Uluslararası premium standartların üzerinde hizmet kalitesi ve hasta deneyimi skoru." },
+      "c2": { "val": "72k+", "title": "Uzaktan Muayene", "desc": "Hızlı erişim, doğru klinik karar ve düşük hata oranı ile gerçekleştirilen dijital muayeneler." },
+      "c3": { "val": "18k+", "title": "Evde Sağlık Ziyareti", "desc": "Evde bakım, pansuman ve tetkik süreçlerinde yüksek profesyonellik ve dijital raporlama." },
+      "c4": { "val": "55+", "title": "Kurumsal İş Birliği", "desc": "Hastaneler, sigorta şirketleri ve global kuruluşlarla sürdürülebilir güçlü ağ." },
+      "c5": { "val": "200+", "title": "Genetik Test Türü", "desc": "Intergen iş birliğiyle gerçekleştirilen, klinik olarak yorumlanmış geniş test portföyü." },
+      "c6": { "val": "%40", "title": "Biyobelirteç İyileşmesi", "desc": "Longevity programlarında inflamasyon ve metabolik göstergelerde ortalama iyileşme oranı." },
+      "c7": { "val": "24/7", "title": "Dijital İzleme", "desc": "Doktor, hemşire ve hasta arasında kesintisiz veri akışı ve operasyonel şeffaflık." },
+      "c8": { "val": "1.5k+", "title": "Acil Müdahale", "desc": "VERA Air Clinic ile kara ve hava ambulans operasyonlarında hayat kurtaran hız." }
+    },
+    "dashboard": {
+      "title": "VERA Outcomes Dashboard",
+      "desc": "Veriler, algoritmalar ve klinik geri bildirimler birleşerek VERA’nın kalite yönetim sistemini oluşturur.",
+      "m1": { "title": "Klinik Etkinlik", "sub": "Tedavi Yanıt Oranı" },
+      "m2": { "title": "Operasyonel Kalite", "sub": "Hizmet Hızı" },
+      "m3": { "title": "Hasta Deneyimi", "sub": "Net Tavsiye Skoru" }
+    },
+    "closing": "VERA’nın başarı sonuçları; modern tıbbın, biyoteknolojinin ve dijital sağlığın birleştiği güçlü bir ekosistemin doğal çıktılarıdır."
+  },
+  "DigitalSection": {
+    "tagline": "Sağlık Hizmetlerini Dijital, Akıllı ve Şeffaf Hale Getiren Entegre Platform",
+    "subTagline": "Tek bir platformda doktor, hemşire, laboratuvar, genetik test, saha operasyonu ve klinik raporlama.",
+    "intro": "VERA Dijital Platformu; hasta, doktor, hemşire ve laboratuvarı tek bir ekosistemde birleştiren modern bir sağlık işletim sistemidir. Tüm süreçler—randevudan genetik sonuçlara kadar—tek ekranda izlenebilir.",
+    "platforms": {
+      "doctors": { "title": "VERA Doctors", "desc": "Uzaktan muayene, e-Reçete ve klinik raporlama için premium hekim arayüzü." },
+      "nurses": { "title": "VERA Nurses", "desc": "Saha operasyonlarını, evde bakımı ve numune süreçlerini yöneten mobil hemşire asistanı." },
+      "intergen": { "title": "Intergen Genetics", "desc": "Genetik test sonuçlarını klinik olarak yorumlayan ve raporlayan analiz platformu." },
+      "medical": { "title": "VERA Medical Services", "desc": "Global hasta yönetimi, tedavi planlama ve uluslararası operasyon paneli." },
+      "blood": { "title": "VERA Kan Alma", "desc": "Numune takibi, barkodlama ve laboratuvar entegrasyonunu yöneten dijital sistem." }
+    },
+    "features": [
+      "Güvenli Giriş & 2FA", "KVKK + GDPR Uyumlu", "Real-Time İletişim", "Tam Dijital Log", 
+      "Cloud Altyapı", "Mobil & Desktop", "E-Nabız Entegrasyonu", "Analiz Dashboardları"
+    ],
+    "flow": {
+      "title": "Entegre Çalışma Akışı",
+      "steps": ["Doktor", "Hemşire", "Laboratuvar", "Genetik", "Tedavi", "Dashboard", "Takip"]
+    }
+  },
+  "JoinSection": {
+    "tagline": "Sağlığınızı Birlikte Yönetelim",
+    "subTagline": "Bilimsel, kişiselleştirilmiş ve dijital sağlık modeline katılın.",
+    "description": "VERA Premium Care, modern tıbbı teknoloji, genetik bilim ve ileri biyoteknolojiyle birleştirerek herkes için ulaşılabilir bir sağlık ekosistemi sunar. Sağlığınızı korumak ve geleceğe hazırlamak için yanınızdayız.",
+    "cards": {
+      "individual": {
+        "title": "Bireysel Sağlık Hizmeti",
+        "desc": "Doktorlarımızla hemen görüşün. Uzaktan sağlık, evde bakım veya genetik testler için hızlı randevu.",
+        "btn": "Randevu Oluştur"
+      },
+      "corporate": {
+        "title": "Kurumsal İş Birliği",
+        "desc": "Kurumunuz için 360° sağlık çözümleri. Şirketler, hastaneler ve klinikler için kapsamlı yönetim.",
+        "btn": "Kurumsal Teklif Alın"
+      },
+      "professional": {
+        "title": "Sağlık Profesyonelleri",
+        "desc": "Doktorlar, hemşireler ve uzmanlar için kariyer fırsatı. VERA ekosisteminin bir parçası olun.",
+        "btn": "Profesyonel Başvuru"
+      }
+    },
+    "whatsapp": "7/24 WhatsApp Destek: Hemen yazın, saniyeler içinde yanıt verelim."
+  },
+  "WhyVeraPage": {
+    "hero": {
+      "label": "Geleceğin Sağlık Vizyonu",
+      "title": "Sağlığı Yeniden Tanımlayan Bilimsel ve Dijital Ekosistem",
+      "subtitle": "VERA Premium Care, modern tıbbı; genetik bilimi, dijital sağlık teknolojileri ve saha operasyonlarıyla birleştirerek herkes için erişilebilir, kişiselleştirilmiş ve sürdürülebilir bir sağlık modeli sunar.",
+      "desc": "Sağlık artık yalnızca tedavi değildir. Sağlık; takip edilen, yönetilen, optimize edilen bir yaşam yolculuğudur. VERA, bu yolculuğu bilimsel doğruluk ve ileri teknoloji ile destekler."
+    }
+  }, 
+  "AboutPage": {
+    "hero": {
+      "label": "Hakkımızda",
+      "title_line1": "Güvenilir Sağlık Hizmetinde",
+      "title_line2": "Yeni Bir Dönem",
+      "desc": "VERA Premium Care olarak, evde sağlık hizmetleri, hemşirelik ve dijital sağlık teknolojilerini bir araya getirerek güvenilir, erişilebilir ve modern bir sağlık ekosistemi oluşturuyoruz.",
+      "stats": {
+        "s1_val": "150K+", "s1_label": "Hasta",
+        "s2_val": "870+", "s2_label": "Sağlık Personeli",
+        "s3_val": "%99", "s3_label": "Memnuniyet"
+      },
+      "features": {
+        "f1_title": "7/24 Tıbbi Destek", "f1_desc": "İhtiyacınız olduğunda her an yanınızdayız",
+        "f2_title": "Sertifikalı Profesyoneller", "f2_desc": "Lisanslı doktor ve hemşirelerden hizmet alın",
+        "f3_title": "Kişiselleştirilmiş Bakım", "f3_desc": "Her hastaya özel oluşturulmuş bakım planları",
+        "f4_title": "Dijital Sağlık Sistemi", "f4_desc": "Modern teknoloji ve sağlık bir arada"
+      }
+    },
+    "story": {
+      "label": "Hikayemiz",
+      "title": "VERA’nın Hikâyesi",
+      "p1": "VERA Premium Care, Türkiye’nin güçlü sağlık altyapısı ve uzun yıllara dayanan klinik deneyimi üzerine kurulan yenilikçi bir sağlık modelidir.",
+      "p2": "Kuruluşundaki temel amaç; klasik sağlık sisteminin sınırlarını aşarak modern tıp bileşenlerini tek bir ekosistemde birleştirmek oldu:",
+      "components": {
+        "c1": "Bilimsel Veri",
+        "c2": "Genetik Analiz",
+        "c3": "Dijital Takip",
+        "c4": "Saha Operasyonları",
+        "c5": "Rejeneratif Tıp",
+        "c6": "Longevity Yaklaşımı"
+      },
+      "closing": "VERA; bireylerin sağlıkla ilişkisini “reaktif modelden” çıkarıp proaktif, ölçülebilir ve sürekli izlenen bir modele dönüştürmeyi hedefler."
+    }
+  },
+  "CorporatePage": {
+    "hero": {
+      "label": "Kurumsal Çözümler",
+      "title": "İş Yerinizde Sağlık, İşinizde Verimlilik",
+      "subtitle": "Şirketler, oteller, fabrikalar ve havayolları için uçtan uca sağlık yönetimi ve çalışan iyi yaşam (wellbeing) programları.",
+      "btn": "Kurumsal Teklif Alın"
+    },
+    "sectors": {
+      "title": "Hizmet Verdiğimiz Sektörler",
+      "subtitle": "Entegre sağlık çözümlerimizi farklı kurum ve iş ortaklarıyla birlikte sunuyoruz.",
+      "list": {
+        "hospitals": "Hastaneler",
+        "clinics": "Klinikler",
+        "labs": "Laboratuvarlar",
+        "pharmacies": "Eczaneler",
+        "tourism": "Tıbbi Turizm",
+        "airlines": "Havayolları",
+        "companies": "Şirketler",
+        "public": "Kamu",
+        "ngos": "NGO'lar"
+      }
+    },
+    "values": {
+      "title": "Değerlerimiz",
+      "subtitle": "VERA Premium Care olarak tüm hizmetlerimizi uluslararası standartlar, güçlü etik ilkeler ve güvenilir teknolojik altyapı üzerine inşa ediyoruz. Hastalarımıza, iş ortaklarımıza ve sağlık profesyonellerine her aşamada güvenilir, şeffaf ve sürdürülebilir çözümler sunmak temel önceliğimizdir.",
+      "cards": {
+        "v1_title": "Hizmet Kalitesine Güvence",
+        "v1_desc": "Dünya standartlarında, bireyselleştirilmiş ve etkili sağlık hizmeti sunarak her hastaya en doğru bakım yaklaşımlarını uyguluyoruz.",
+        "v2_title": "Finansal Güvenlik",
+        "v2_desc": "Tüm mali süreçlerde tam şeffaflık sağlayarak güvenli ödeme altyapısı ve net maliyet bilgilendirmesi sunuyoruz.",
+        "v3_title": "Hizmetin Verimliliği",
+        "v3_desc": "Hastaların ve sağlık kurumlarının ihtiyaçlarına uygun, doğru, hızlı ve kesintisiz bir hizmet akışı sağlıyoruz.",
+        "v4_title": "Etik Değerlere Uyumluluk",
+        "v4_desc": "Tüm sağlık süreçlerinin tıbbi etik ilkelerine tam uyumlu biçimde yürütülmesini temel bir sorumluluk olarak benimsiyoruz.",
+        "v5_title": "Veri Gizliliği",
+        "v5_desc": "Hasta ve kurum bilgilerinin korunmasını uluslararası güvenlik standartları çerçevesinde titizlikle sağlıyoruz.",
+        "v6_title": "İletişim Güvencesi",
+        "v6_desc": "Sağlık kurumları, hastalar ve sağlık profesyonelleri arasında kesintisiz ve güvenli bir iletişim altyapısı sunuyoruz."
+      }
+    },
+    "cta": {
+      "title": "Kurumunuza Özel Sağlık Planı",
+      "desc": "İhtiyaçlarınızı belirleyelim, size özel bir sağlık ekosistemi kuralım.",
+      "btn": "Bizimle İletişime Geçin"
+    }
+  },
+  "ProcessPage": {
+    "hero": {
+      "label": "Süreç Yönetimi",
+      "title": "Sizin İçin Tasarlanmış Kusursuz Bir Yolculuk",
+      "desc": "VERA Premium Care, karmaşık sağlık süreçlerini sizin için sadeleştirir. İlk temastan tedavi sonrasına kadar her adımda yanınızdayız."
+    },
+    "timeline": {
+      "step1_title": "Başvuru ve Dijital Dosya",
+      "step1_desc": "Web sitemiz veya mobil uygulamamız üzerinden kaydınızı oluşturun. Sağlık geçmişinizi, raporlarınızı ve genetik verilerinizi güvenli buluta yükleyin.",
+      "step2_title": "360° Uzman Değerlendirmesi",
+      "step2_desc": "Dosyanız; dahiliye, genetik ve kardiyoloji uzmanlarından oluşan konseyimiz tarafından incelenir. Size özel bir ön protokol hazırlanır.",
+      "step3_title": "Konsiyerj ve Planlama",
+      "step3_desc": "Uluslararası hastalarımız için uçuş, vize, konaklama ve transfer süreçleri kişisel asistanınız tarafından organize edilir.",
+      "step4_title": "VIP Karşılama ve Tedavi",
+      "step4_desc": "Havalimanında karşılanırsınız. Kliniğimizde veya anlaşmalı hastanelerimizde bekleme süresi olmaksızın tedaviniz başlar.",
+      "step5_title": "Genetik ve Biyolojik Analiz",
+      "step5_desc": "Intergen laboratuvarlarında detaylı genetik taramalar yapılır. Tedaviniz sadece bugünü değil, geleceği de kapsayacak şekilde optimize edilir.",
+      "step6_title": "Sürekli Takip ve Longevity",
+      "step6_desc": "Tedavi bitse bile ilişkimiz bitmez. VERA Dashboard üzerinden sağlık verileriniz 7/24 izlenir ve proaktif uyarılar alırsınız."
+    },
+    "faq": {
+      "title": "Sıkça Sorulan Sorular",
+      "subtitle": "Aklınızdaki soruları yanıtlıyoruz.",
+      "q1": "Yabancı hastalar için vize desteği veriyor musunuz?",
+      "a1": "Evet, VERA Medical Services departmanımız size resmi davet mektubu gönderir ve vize sürecinizde konsolosluk işlemlerine destek olur.",
+      "q2": "Sigortam tedaviyi karşılar mı?",
+      "a2": "Global sigorta şirketlerinin birçoğu ile anlaşmamız vardır. Poliçenizi bize ilettiğinizde provizyon ekibimiz sizin için sorgulama yapar.",
+      "q3": "Sonuçlarım ne kadar sürede çıkar?",
+      "a3": "Rutin testler 24 saat içinde, kapsamlı genetik paneller ise 3-4 hafta içinde sonuçlanır ve dijital panelinize yüklenir.",
+      "q4": "Doktorumla kendi dilimde konuşabilir miyim?",
+      "a4": "Evet, VERA bünyesinde İngilizce, Arapça, Rusça ve Fransızca bilen tercüman ve asistanlarımız 7/24 yanınızdadır."
+    }
+  },
+  "PlatformPage": {
+    "hero": {
+      "label": "Health OS v2.0",
+      "title": "Sağlık Yönetiminin Dijital Omurgası",
+      "desc": "VERA, sadece bir hizmet sağlayıcı değil, aynı zamanda uçtan uca entegre bir teknoloji şirketidir. Kendi geliştirdiğimiz yazılımlar ile sağlık verilerini güvenle işliyor, analiz ediyor ve anlama kavuşturuyoruz."
+    }
+  },
+  "SectorsPage": {
+    "hero": {
+      "label": "Sektörel Çözümler",
+      "title": "Farklı Endüstriler İçin Entegre Sağlık Altyapısı",
+      "desc": "VERA Premium Care; hastanelerden havayollarına, kamu kurumlarından global şirketlere kadar geniş bir yelpazede özelleştirilmiş sağlık ve teknoloji çözümleri sunar."
+    },
+    "list": {
+      "hospitals": { "title": "Hastaneler", "desc": "Hasta takip süreçlerini dijitalleştiriyor, evde bakım ve taburcu sonrası takip hizmetleriyle hastane yükünü hafifletiyoruz." },
+      "clinics": { "title": "Klinikler", "desc": "Butik klinikler için laboratuvar ve genetik test altyapısı sağlayarak hizmet kapasitelerini artırıyoruz." },
+      "labs": { "title": "Laboratuvarlar", "desc": "Numune lojistiği ve dijital raporlama entegrasyonu ile laboratuvar operasyonlarını sahaya taşıyoruz." },
+      "pharmacies": { "title": "Eczaneler", "desc": "İlaç takip ve danışmanlık süreçlerinde dijital entegrasyon çözümleri." },
+      "tourism": { "title": "Tıbbi Turizm", "desc": "Uluslararası hastalar için vize, transfer, konaklama ve tedavi süreçlerinin uçtan uca yönetimi." },
+      "airlines": { "title": "Havayolları", "desc": "Uçuş ekipleri için sağlık taramaları, 'Fit to Fly' raporları ve hava ambulansı operasyonları." },
+      "companies": { "title": "Kurumsal Şirketler", "desc": "Çalışan sağlığı, wellbeing programları ve yerinde revir hizmetleri ile verimliliği artırıyoruz." },
+      "public": { "title": "Kamu Kurumları", "desc": "Toplum sağlığı projeleri ve dijital sağlık dönüşümünde stratejik çözüm ortaklığı." },
+      "ngos": { "title": "STK'lar (NGO)", "desc": "İnsani yardım ve sağlık projelerinde operasyonel ve medikal destek." }
+    },
+    "collaboration": {
+      "title": "İş Birliği Modeli",
+      "desc": "Kurumunuzun ihtiyaçlarına göre esnek, ölçeklenebilir ve dijital tabanlı bir ortaklık yapısı sunuyoruz.",
+      "btn": "İş Ortağımız Olun"
+    }
+  },
+  "OutcomesPage": {
+    "hero": {
+      "label": "Klinik Başarı & Veriler",
+      "title": "Kanıta Dayalı, Ölçülebilir ve Şeffaf Sonuçlar",
+      "desc": "VERA Premium Care ekosisteminde her adım kayıt altındadır. Tedavi başarı oranlarımız, hasta memnuniyetimiz ve operasyonel hızımız, uluslararası standartların üzerinde performans gösterir."
+    },
+    "impact": {
+      "title": "Klinik Etki Raporu",
+      "desc": "Kronik hastalık yönetimi ve preventif (koruyucu) tıp alanındaki güncel başarı oranlarımız.",
+      "diabetes": "Diyabet Yönetimi",
+      "diabetes_desc": "HbA1c seviyelerinde ortalama düşüş",
+      "hypertension": "Hipertansiyon",
+      "hypertension_desc": "Kan basıncı kontrol altına alınan hasta oranı",
+      "weight": "Metabolik Sağlık",
+      "weight_desc": "Vücut Kitle İndeksi (BMI) optimizasyonu",
+      "genetics": "Genetik Risk Yönetimi", 
+      "genetics_desc": "Kalıtsal risklerin erken tespiti ile önleyici tedavi başarısı"
+    },
+    "metrics": {
+      "title": "Operasyonel Mükemmellik",
+      "m1_val": "%99.8", "m1_label": "Teşhis Doğruluğu",
+      "m2_val": "12dk", "m2_label": "Ort. Müdahale Süresi",
+      "m3_val": "%96", "m3_label": "Tedaviye Uyum",
+      "m4_val": "4.9/5", "m4_label": "Hasta Memnuniyeti"
+    }
+  },
+  "InternationalPage": {
+    "hero": {
+      "label": "Sağlık Turizmi & Global Bakım",
+      "title": "Sınırların Ötesinde Dünya Standartlarında Sağlık",
+      "desc": "Dünyanın neresinde olursanız olun, VERA Premium Care ekosistemi size bir uçak bileti kadar yakın. VIP transferden konaklamaya, tedaviden ülkenize dönüşe kadar tüm sürecinizi yönetiyoruz."
+    },
+    "steps": {
+      "title": "Adım Adım Sağlık Yolculuğunuz",
+      "s1_title": "Ücretsiz İkinci Görüş", "s1_desc": "Raporlarınızı gönderin, uzman doktorlarımız 24 saat içinde tedavi planınızı ve maliyet tablonuzu oluştursun.",
+      "s2_title": "Seyahat Planlaması", "s2_desc": "Vize desteği, uçak bileti organizasyonu ve otel rezervasyonlarınız ekibimiz tarafından yapılır.",
+      "s3_title": "VIP Karşılama", "s3_desc": "Havalimanında sizi özel aracımızla karşılıyor, otelinize ve kliniğimize transferinizi sağlıyoruz.",
+      "s4_title": "Tedavi & Bakım", "s4_desc": "Bekleme süresi olmadan, kendi dilinizi konuşan asistan eşliğinde tedavinizi oluyorsunuz."
+    },
+    "services": {
+      "title": "Size Özel Concierge Hizmetleri",
+      "hotel_title": "5 Yıldızlı Konaklama", "hotel_desc": "Anlaşmalı lüks otellerde konforlu dinlenme imkanı.",
+      "transfer_title": "VIP Transfer", "transfer_desc": "Havalimanı ve klinik arası özel şoförlü araç hizmeti.",
+      "lang_title": "Tercüman Desteği", "lang_desc": "İngilizce, Arapça, Rusça ve Fransızca bilen asistanlar.",
+      "legal_title": "Hukuki Destek", "legal_desc": "Vize, sigorta ve resmi evrak işlemlerinde tam destek."
+    },
+    "cta": {
+      "title": "Tedavinizi Planlamaya Başlayın",
+      "btn": "Uluslararası Hasta Formu"
+    }
+  },
+  "UniversePage": {
+    "hero": {
+      "label": "VERA Evreni",
+      "title": "360° Entegre Sağlık Ekosistemi",
+      "desc": "Doktordan hemşireye, genetikten biyoteknolojiye, ambulanstan eğitime kadar sağlığın tüm bileşenleri tek bir çatı altında."
+    },
+    "cards": {
+      "doctors": { "title": "VERA Doctors", "desc": "7/24 Uzaktan Görüntülü Muayene ve Dijital Sağlık." },
+      "nurses": { "title": "VERA Nurses", "desc": "Profesyonel Evde Bakım ve Saha Hemşireliği." },
+      "blood": { "title": "VERA Kan Alma", "desc": "Konumda Numune Alımı ve Lojistik Yönetimi." },
+      "intergen": { "title": "VERA Intergen", "desc": "İleri Genetik Tanı ve Moleküler Analiz Merkezi." },
+      "avicerna": { "title": "AviceRNA Bio", "desc": "RNA Tabanlı Biyoteknoloji ve Kök Hücre Üretimi." },
+      "cellular": { "title": "Cellular Treatments", "desc": "Rejeneratif Tıp ve Hücresel Tedavi Protokolleri." },
+      "air": { "title": "VERA Air Clinic", "desc": "Hava ve Kara Ambulansı ile Uluslararası Transfer." },
+      "wellbeing": { "title": "VERA Wellbeing", "desc": "Longevity, Detoks ve Yaşam Tarzı Yönetimi." },
+      "masterclass": { "title": "VERA Masterclass", "desc": "Sağlık Profesyonelleri İçin Akademi ve Eğitim." },
+      "medical": { "title": "Medical Services", "desc": "Global Hasta Operasyonları ve Sağlık Turizmi." },
+      "labs": { "title": "VERA Labs", "desc": "Entegre Laboratuvar ve Sonuç Raporlama Ağı." },
+      "obesity": { "title": "VERA Obesity", "desc": "Metabolik Cerrahi ve Obezite Yönetim Merkezi." },
+      "genetics": { "title": "VERA Genetics", "desc": "Kişiselleştirilmiş Genetik Danışmanlık Hizmetleri." },
+      "group": { "title": "VERA Health Group", "desc": "Stratejik Yönetim ve Sağlık Yatırımları Merkezi." }
+    }
+  },
+  "ContactPage": {
+    "hero": {
+      "label": "Bize Ulaşın",
+      "title": "Sağlık Yolculuğunuzda Yanınızdayız",
+      "desc": "Sorularınız, randevu talepleriniz veya kurumsal iş birlikleriniz için 7/24 bizimle iletişime geçebilirsiniz."
+    },
+    "form": {
+      "title": "İletişim Formu",
+      "name": "Adınız Soyadınız",
+      "email": "E-posta Adresiniz",
+      "phone": "Telefon Numaranız",
+      "subject": "Konu Seçiniz",
+      "subjects": {
+        "general": "Genel Bilgi",
+        "appointment": "Randevu Talebi",
+        "international": "Uluslararası Hasta",
+        "corporate": "Kurumsal İş Birliği"
+      },
+      "message": "Mesajınız",
+      "btn": "Mesajı Gönder"
+    },
+    "info": {
+      "address": "Merkez Ofis",
+      "address_desc": "Levent, Büyükdere Cd. No:123, İstanbul",
+      "phone": "Çağrı Merkezi",
+      "email": "E-posta"
+    }
+  }
+
+  
+}
